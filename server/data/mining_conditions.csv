@@ -1,0 +1,17 @@
+location,equipment_status,weather_condition,production_rate,safety_incidents,recommendations,date_recorded
+Pit_A,Operational,Clear,850,0,Continue normal operations with regular maintenance checks,2024-11-01
+Pit_B,Maintenance,Rainy,0,1,Suspend operations until weather clears and complete safety review,2024-11-01
+Crusher_1,Operational,Clear,1200,0,Increase throughput capacity during optimal conditions,2024-11-01
+Haul_Route_1,Degraded,Clear,600,0,Schedule immediate road maintenance to prevent further degradation,2024-11-01
+Pit_A,Operational,Clear,875,0,Maintain current production levels and monitor equipment,2024-11-02
+Pit_C,Operational,Partly Cloudy,720,0,Production within normal range continue monitoring,2024-11-02
+Crusher_2,Operational,Clear,950,0,Consider increasing feed rate to maximize output,2024-11-02
+Haul_Route_2,Operational,Clear,800,0,Optimal hauling conditions maintain current routes,2024-11-02
+Pit_B,Operational,Clear,500,0,Resume operations gradually after maintenance completion,2024-11-03
+Stockpile_1,Operational,Clear,0,0,Monitor inventory levels and plan for redistribution,2024-11-03
+Loading_Point_1,Operational,Clear,1100,0,Efficient loading operations continue current procedures,2024-11-03
+Pit_A,Operational,Windy,800,0,Reduce operations slightly due to wind conditions,2024-11-03
+Pit_C,Operational,Clear,750,0,Production levels stable continue monitoring,2024-11-04
+Crusher_1,Maintenance,Clear,0,0,Scheduled preventive maintenance expected completion in 24 hours,2024-11-04
+Haul_Route_1,Operational,Clear,750,0,Road maintenance completed resume normal operations,2024-11-04
+Pit_A,Operational,Clear,900,0,Optimal conditions increase production targets,2024-11-04
